@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Runtime state and logs (mail IDs, subjects, sender names)
+last_run.json
+calendar_state.json
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local tool settings
+.claude/settings.local.json

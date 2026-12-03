@@ -1,0 +1,38 @@
+{
+  "auto_run": false,
+  "lookback_hours_first_run": 24,
+  "folders": ["Inbox"],
+  "include_meeting_invites": true,
+  "show_preview": false,
+  "preview_chars": 150,
+
+  "rules": {
+    "vip_senders": [],
+    "vip_domains": [],
+    "subject_keywords": [
+      "urgent", "asap", "approve", "approval", "action required", "deadline", "important",
+      "ด่วน", "อนุมัติ", "ขออนุมัติ", "แจ้งเตือน"
+    ],
+    "subject_words": ["AX", "P.A.S."],
+    "high_importance_flag": true,
+    "flagged_items": true,
+    "direct_to_me": true,
+    "direct_to_me_max_recipients": 3
+  },
+
+  "calendar": {
+    "enabled": true,
+    "agenda_time": "08:45",
+    "agenda_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "reminder_minutes": 10,
+    "ignore_organizer_contains": ["Communication Center"],
+    "ignore_subject_contains": []
+  },
+
+  "ignore": {
+    "senders": [],
+    "sender_name_contains": ["ITSM", "Communication Center"],
+    "sender_contains": ["noreply", "no-reply", "donotreply", "mailer-daemon", "newsletter"],
+    "subject_contains": ["Accepted:", "Declined:", "Tentative:", "Automatic reply", "ตอบกลับอัตโนมัติ"]
+  }
+}
