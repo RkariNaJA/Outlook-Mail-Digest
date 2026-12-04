@@ -13,7 +13,7 @@
       "urgent", "asap", "approve", "approval", "action required", "deadline", "important",
       "ด่วน", "อนุมัติ", "ขออนุมัติ", "แจ้งเตือน"
     ],
-    "subject_words": ["AX", "P.A.S."],
+    "subject_words": ["AX", "P.A.S.", "Movement", "tissue", "JOB", "PO"],
     "high_importance_flag": true,
     "flagged_items": true,
     "direct_to_me": true,
